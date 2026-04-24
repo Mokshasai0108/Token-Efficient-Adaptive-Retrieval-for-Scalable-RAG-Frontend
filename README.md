@@ -54,6 +54,7 @@ This React-based dashboard allows you to:
 ### Prerequisites
 - Node.js (v18+)
 - The TEAR Backend running on `http://localhost:8000`
+- The TEAR Backend at `https://github.com/Mokshasai0108/Tear-RAG-Project`
 
 ### Installation Steps
 
